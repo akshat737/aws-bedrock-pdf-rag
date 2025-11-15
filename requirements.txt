@@ -1,0 +1,10 @@
+boto3
+awscli
+pypdf
+langchain==0.1.17
+streamlit
+faiss-cpu
+langchain-community==0.0.36
+langchain-aws
+langchain-text-splitters
+langchain-core==0.1.52
